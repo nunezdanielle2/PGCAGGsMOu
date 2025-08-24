@@ -1,0 +1,13 @@
+```python
+import random
+
+guess_number = random.randint(1, 100)
+user_input = int(input("Guess the number between 1 and 100: "))
+
+if user_input == guess_number:
+    print("Congratulations! You guessed the correct number.")
+elif user_input < guess_number:
+    print("Try guessing a higher number.")
+else:
+    print("Try guessing a lower number.")
+```
